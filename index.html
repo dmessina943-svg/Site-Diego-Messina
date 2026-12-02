@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Messina | Produtor audiovisual</title>
+    <meta name="description" content="Portfólio de Diego Messina: captação, edição de vídeo, motion design e social media em Fortaleza, CE.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topo">
+    <a href="#home" class="logo">Diego Messina</a>
+    <nav aria-label="Principal">
+        <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#trabalhos">Trabalhos</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#contato" class="nav-contato">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- INÍCIO -->
+<section class="hero" id="home">
+        <!-- COLOQUE AQUI: o vídeo de fundo. Salve como "menu-video.mp4" na mesma pasta do index.html
+         (ou troque o nome no src abaixo). Vídeo curto e leve (até ~10 MB) carrega mais rápido. -->
+    <video autoplay muted loop playsinline class="background-video">
+        <source src="menu-video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-conteudo">
+        <!-- COLOQUE AQUI: seu nome, uma frase de apresentação curta e os botões. -->
+        <h1 class="hero-nome">DIEGO MESSINA</h1>
+        <p class="hero-sub">Produtor audiovisual e estudante de ADS</p>
+        <div class="hero-botoes">
+            <a href="#trabalhos" class="botao">Ver trabalhos</a>
+            <a href="#contato" class="botao">Falar comigo</a>
+        </div>
+    </div>
+</section>
+
+<!-- MINHA HISTÓRIA (junta "Sobre" + experiência e formação numa linha do tempo só) -->
+<!--
+    COLOQUE AQUI (seção Minha história):
+    - FOTO: salve uma foto sua (vertical, 4:5 fica melhor) como imagens/diego.jpg.
+    - TEXTO DA ESQUERDA: sua apresentação. Mantenha curto, 2 parágrafos no máximo.
+    - CAPÍTULOS (lado direito): a ordem é do mais antigo pro mais novo, como uma história.
+        * PERÍODO: troque o texto de <span class="periodo"> pela data real (ex.: "2025 – hoje").
+        * TEXTO: o parágrafo de cada capítulo é a sua voz contando o que viveu ali. Edite à vontade.
+        * LOGO: o <img src="..."> usa o link que você me passou. Links do Google podem parar de funcionar um dia;
+          o mais seguro é baixar cada logo, salvar em imagens/logos/ (ex.: imagens/logos/gadioli.png)
+          e trocar o src. Se o logo não carregar, aparece a sigla (data-sigla).
+        * Os itens com class="item atual" ganham o destaque azul de "em andamento".
+    - Para ADICIONAR um capítulo: copie um <li class="item">...</li> inteiro e cole na ordem certa.
+      Para REMOVER: apague o <li>. Lembre de ajustar o número do "Capítulo".
+-->
+<section class="secao fundo-gradiente historia" id="sobre">
+    <div class="container historia-grid">
+
+        <div class="historia-perfil">
+            <div class="sobre-foto">
+                <img src="imagens/IMG_4940.JPG" alt="Retrato de Diego Messina" onerror="this.parentElement.classList.add('sem-imagem')">
+            </div>
+            <h2 class="titulo-secao">Minha história</h2>
+            <p>Tenho 19 anos, moro em Fortaleza e venho transformando o gosto por vídeo em trabalho desde o curso técnico.</p>
+            <p>Hoje cuido da captação, da edição, do motion e das lives na Gadioli Marketing, e estudo Análise e Desenvolvimento de Sistemas, que me leva do vídeo ao código, como neste site.</p>
+           
+        </div>
+
+        <div class="historia-trilha">
+            <h3 class="trilha-titulo">Do curso técnico até hoje</h3>
+            <ol class="linha-tempo">
+                <li class="item">
+                    <div class="logo-empresa" data-sigla="EJ">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCu_Ub7GHBVmiFotf50URsCNS1L3p1d3sm8rbiZscRih_v4gCHbWzLgFpT&s=10"
+                             alt="Logo EEEP Jaime Alencar de Oliveira" loading="lazy" referrerpolicy="no-referrer"
+                             onerror="this.parentElement.classList.add('sem-logo'); this.remove();">
+                    </div>
+                    <div class="item-card">
+                        <div class="capitulo-topo">
+                            <span class="capitulo-tag">2022 - 2024</span>
+                            <span class="periodo">Formação</span>
+                        </div>
+                        <h4>Técnico em Produção de Áudio e Vídeo</h4>
+                        <p class="empresa">EEEP Jaime Alencar de Oliveira</p>
+                        <p>Foi no curso técnico que comecei a transformar o gosto por vídeo em profissão.</p>
+                    </div>
+                </li>
+                <li class="item">
+                    <div class="logo-empresa" data-sigla="FP">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzO2TFXfg68E_4xW2RQlRMCe85-M87ddUyEn4BEBLBow&s=10"
+                             alt="Logo Firma Produções" loading="lazy" referrerpolicy="no-referrer"
+                             onerror="this.parentElement.classList.add('sem-logo'); this.remove();">
+                    </div>
+                    <div class="item-card">
+                        <div class="capitulo-topo">
+                            <span class="capitulo-tag">Agosto 2025 - Dezembro 2025</span>
+                            <span class="periodo">Antes</span>
+                        </div>
+                        <h4>Editor de vídeo e motion designer</h4>
+                        <p class="empresa">Firma Produções</p>
+                        <p>Aqui entrei de vez na edição de vídeo e na criação de animações.</p>
+                    </div>
+                </li>
+                <li class="item">
+                    <div class="logo-empresa" data-sigla="TV">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRuAvqLpU41YRGGKOsOyEKaBnRDAtJKQw-pWvMRzy1uQ&s=10"
+                             alt="Logo TV Cidade" loading="lazy" referrerpolicy="no-referrer"
+                             onerror="this.parentElement.classList.add('sem-logo'); this.remove();">
+                    </div>
+                    <div class="item-card">
+                        <div class="capitulo-topo">
+                            <span class="capitulo-tag">Julho 2025 - Julho 2026</span>
+                            <span class="periodo">Antes</span>
+                        </div>
+                        <h4>Editor de vídeo e switcher</h4>
+                        <p class="empresa">TV Cidade</p>
+                        <p>Editei vídeos e operei o switcher passando TP, num ritmo em que o vídeo precisa ficar pronto na hora.</p>
+                    </div>
+                </li>
+                <li class="item atual">
+                    <div class="logo-empresa" data-sigla="GM">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVkI1Ukf_KqOB3tW3vkuBQ7h2EDF7D3xNlhely9QUpiA&s=10"
+                             alt="Logo Gadioli Marketing" loading="lazy" referrerpolicy="no-referrer"
+                             onerror="this.parentElement.classList.add('sem-logo'); this.remove();">
+                    </div>
+                    <div class="item-card">
+                        <div class="capitulo-topo">
+                            <span class="capitulo-tag">Julho 2026 - Presente</span>
+                            <span class="periodo atual">Atualmente</span>
+                        </div>
+                        <h4>Social media</h4>
+                        <p class="empresa">Gadioli Marketing</p>
+                        <p>Cuido da captação, da edição, das artes em After Effects e das lives no StreamYard.</p>
+                    </div>
+                </li>
+                <li class="item atual">
+                    <div class="logo-empresa" data-sigla="UN">
+                        <img src="https://play-lh.googleusercontent.com/5bfp6Vr6FHot2jRlM12Oz-vt11_RMVbVwG_LAQffrUvHLRpJToPGBV2hCKaR94Shep_Yrl138Xz1xc3UkdeZQw"
+                             alt="Logo Uninter" loading="lazy" referrerpolicy="no-referrer"
+                             onerror="this.parentElement.classList.add('sem-logo'); this.remove();">
+                    </div>
+                    <div class="item-card">
+                        <div class="capitulo-topo">
+                            <span class="capitulo-tag">Ensino Superior</span>
+                            <span class="periodo atual">Atualmente</span>
+                        </div>
+                        <h4>Análise e Desenvolvimento de Sistemas</h4>
+                        <p class="empresa">Uninter</p>
+                        <p>Estudo para unir vídeo e código, e este portfólio é um dos meus projetos.</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+
+    </div>
+</section>
+
+<!-- TRABALHOS -->
+<section class="secao trabalhos" id="trabalhos">
+    <div class="container">
+        <h2 class="titulo-secao">Trabalhos</h2>
+        <p class="intro-secao">Uma amostra do que já captei, editei e animei. Clique em um trabalho para assistir completo.</p>
+    </div>
+
+    <div class="mosaico" aria-label="Galeria de trabalhos">
+        <!-- Fileiras que aparecem no site. Ficam vazias aqui: o script.js coloca os cards nelas,
+             pegando os trabalhos da lista organizada por categoria logo abaixo.
+             data-sentido="esquerda" ou "direita" define pra que lado a fileira anda. -->
+        <div class="faixa" data-sentido="esquerda"></div>
+        <div class="faixa" data-sentido="direita"></div>
+        <div class="faixa" data-sentido="esquerda"></div>
+    </div>
+
+    <!--
+        ===== LISTA DOS TRABALHOS (organizada por categoria) =====
+        Aqui no código os trabalhos ficam agrupados: Edição de vídeo (9), Lives (4), Motion design (4), Site (1).
+        No site, eles aparecem misturados nas 3 fileiras, do jeito que você escolheu.
+        Esta lista fica escondida (hidden): o script.js move cada card para a fileira certa.
+
+        Cada <figure class="card ..."> é UM trabalho. Em cada um, edite estas coisas:
+
+        1) POSIÇÃO NA GALERIA -> data-posicao="fileira-ordem"
+           Ex.: "1-3" = fileira 1, terceiro card da esquerda pra direita. Troque os números pra mudar o lugar
+           dele no site, sem precisar mover o código de lugar. (Cards sem data-posicao vão pra fileira
+           que tiver menos cards.)
+
+        2) VÍDEO CURTO -> data-video="videos/trabalhos/01.mp4"
+           É o trecho que toca SOZINHO no card (mudo e em loop).
+           Salve em  videos/trabalhos/  (pasta ao lado de "imagens"), com o nome do card.
+           Use 5 a 10 segundos, 480p ou 720p, .mp4 (H.264), de preferência abaixo de 2 MB.
+           Só toca o que está visível na tela (o resto fica pausado).
+
+        3) VÍDEO COMPLETO (no próprio site) -> data-completo="videos/completos/01.mp4"
+           É o vídeo INTEIRO que abre quando a pessoa clica no card (com controles e som), sem sair do site.
+           Salve em  videos/completos/  (pasta ao lado de "videos/trabalhos"), com o número do card (01.mp4 ... 18.mp4),
+           ou troque o nome no data-completo.
+           Se o arquivo ainda não existir, o clique abre o trecho curto, então o site nunca fica quebrado.
+           DICAS pra não ficar pesado: exporte em 720p, H.264 (.mp4) e marque "otimizar para streaming"
+           (assim o vídeo começa a tocar antes de baixar tudo). Evite passar de uns 20 a 30 MB por vídeo.
+
+        3b) LINK DO DRIVE (opcional) -> data-drive="COLE-AQUI-O-LINK-DO-DRIVE"
+           Só use se NÃO tiver o vídeo completo em data-completo. Com um link do Drive, o clique abre o vídeo do Drive.
+           Com um link válido (Drive ou outro), também aparece o botão "Ver completo" que abre em outra aba.
+           No card de SITE, você pode colar aqui o endereço do site (ex.: https://meusite.vercel.app).
+           Enquanto o texto continuar "COLE-AQUI-O-LINK-DO-DRIVE", ele é ignorado.
+
+        3c) BOTÃO "VEJA COMPLETO" (YouTube ou qualquer link) -> data-link="https://youtube.com/..."
+           Cole o link do vídeo completo (YouTube, por exemplo). Quando a pessoa clica no card, abre o trecho curto
+           e, ao lado do título, aparece o botão "Veja completo" que abre esse link em outra aba.
+           É o ideal pras LIVES, que são longas demais pra hospedar no site. Funciona em qualquer card.
+           Enquanto o texto continuar "COLE-AQUI-O-LINK-DO-YOUTUBE", o botão fica escondido (não aparece botão quebrado).
+
+        4) TAMANHO -> a classe w1, w2 ou w3 na tag:
+           w1 = estreito (bom p/ vídeo vertical)  |  w2 = médio  |  w3 = largo (bom p/ vídeo horizontal)
+
+        5) TÍTULO e CATEGORIA -> data-titulo="Nome do trabalho" e data-cat="Edição de vídeo".
+           O título aparece na janela ao clicar; a categoria aparece como etiqueta quando passa o mouse.
+
+        6) CAPA (opcional) -> style="--img:url('imagens/trabalhos/01.jpg')"
+           Só aparece enquanto o vídeo carrega. Pode apagar o --img se não quiser fazer capas.
+
+        Para ADICIONAR um trabalho: copie um <figure ...></figure> inteiro e cole dentro do grupo da categoria.
+        Para REMOVER: apague o <figure>.
+    -->
+    <div id="trabalhos-dados" hidden>
+
+        <!-- ========== EDIÇÃO DE VÍDEO (9) ========== -->
+            <figure class="card w3" data-posicao="1-1" style="--img:url('imagens/trabalhos/01.jpg')" data-video="videos/trabalhos/Bosque Cortado.mp4" data-completo="videos/completos/Video Bosque Atins.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Edição de vídeo 01" data-cat="Edição de vídeo"></figure>
+            <figure class="card w2" data-posicao="1-3" style="--img:url('imagens/trabalhos/03.jpg')" data-video="videos/trabalhos/Mario Cortado.mp4" data-completo="videos/completos/Mario.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Edição de vídeo 03" data-cat="Edição de vídeo"></figure>
+            <figure class="card w1" data-posicao="1-5" style="--img:url('imagens/trabalhos/05.jpg')" data-video="videos/trabalhos/Now 1 cortado.mp4" data-completo="videos/completos/Video 4 NOW.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Edição de vídeo 05" data-cat="Edição de vídeo"></figure>
+            <figure class="card w2" data-posicao="2-2" style="--img:url('imagens/trabalhos/08.jpg')" data-video="videos/trabalhos/Now 2 Cortado.mp4" data-completo="videos/completos/Video 5 NOW.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Edição de vídeo 08" data-cat="Edição de vídeo"></figure>
+            <figure class="card w3" data-posicao="2-4" style="--img:url('imagens/trabalhos/10.jpg')" data-video="videos/trabalhos/Obras cortado.mp4" data-completo="videos/completos/Video Obras Now.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Edição de vídeo 10" data-cat="Edição de vídeo"></figure>
+            <figure class="card w2" data-posicao="2-6" style="--img:url('imagens/trabalhos/12.jpg')" data-video="videos/trabalhos/Prime Cortado.mp4" data-completo="videos/completos/Video Fantastique Prime 2.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Edição de vídeo 12" data-cat="Edição de vídeo"></figure>
+            <figure class="card w2" data-posicao="3-1" style="--img:url('imagens/trabalhos/13.jpg')" data-video="videos/trabalhos/SUS Cortado.mp4" data-completo="videos/completos/Jornal.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Edição de vídeo 13" data-cat="Edição de vídeo"></figure>
+            <figure class="card w3" data-posicao="3-3" style="--img:url('imagens/trabalhos/15.jpg')" data-video="videos/trabalhos/Depoimento cortado.mp4" data-completo="videos/completos/Video Reels Coopercon.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Edição de vídeo 15" data-cat="Edição de vídeo"></figure>
+            <figure class="card w1" data-posicao="3-6" style="--img:url('imagens/trabalhos/18.jpg')" data-video="videos/trabalhos/premio cortado.mp4" data-completo="videos/completos/Roteiro 1 Premio.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Edição de vídeo 18" data-cat="Edição de vídeo"></figure>
+
+        <!-- ========== LIVES (4) ========== -->
+        <!-- Nas Lives: o clique abre o trecho curto e, se você colar o link do YouTube em data-link, aparece o botão "Veja completo". -->
+            <figure class="card w3" data-posicao="1-4" style="--img:url('imagens/trabalhos/04.jpg')" data-video="videos/trabalhos/Webinar Aeroporto Cortado.mp4" data-link="https://www.youtube.com/live/wgDQAiXWfIw?si=2OtXMbnX4qVv2HtL" data-titulo="Lives 04" data-cat="Lives"></figure>
+            <figure class="card w2" data-posicao="1-6" style="--img:url('imagens/trabalhos/06.jpg')" data-video="videos/trabalhos/Webinar IA Cortado.mp4" data-link="https://www.youtube.com/live/GiW_UW5Gf3E?si=UF_BikGOGOgfO4Qh" data-titulo="Lives 06" data-cat="Lives"></figure>
+            <figure class="card w2" data-posicao="2-3" style="--img:url('imagens/trabalhos/09.jpg')" data-video="videos/trabalhos/Webinar Premio Cortado.mp4" data-link="https://www.youtube.com/live/fy3sKA8Ph1E?si=zlhSHFWN4pV7PTwv" data-titulo="Lives 09" data-cat="Lives"></figure>
+            <figure class="card w2" data-posicao="3-5" style="--img:url('imagens/trabalhos/17.jpg')" data-video="videos/trabalhos/Webinar Rogga Cortado.mp4" data-link="https://www.youtube.com/live/v3mwWkWtUNE?si=AiN5awKfIpPAXzXR" data-titulo="Lives 17" data-cat="Lives"></figure>
+
+        <!-- ========== MOTION DESIGN (4) ========== -->
+            <figure class="card w2" data-posicao="1-2" style="--img:url('imagens/trabalhos/02.jpg')" data-video="videos/trabalhos/Lower Third Now Living.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Motion design 02" data-cat="Motion design"></figure>
+            <figure class="card w3" data-posicao="2-1" style="--img:url('imagens/trabalhos/07.jpg')" data-video="videos/trabalhos/Lower Third Premio.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Motion design 07" data-cat="Motion design"></figure>
+            <figure class="card w1" data-posicao="2-5" style="--img:url('imagens/trabalhos/11.jpg')" data-video="videos/trabalhos/Samba Cortado.mp4" data-completo="videos/completos/Marketing Adidas Samba - Diego Messina.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Motion design 11" data-cat="Motion design"></figure>
+            <figure class="card w2" data-posicao="3-4" style="--img:url('imagens/trabalhos/16.jpg')" data-video="videos/trabalhos/Now Design cortado.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Motion design 16" data-cat="Motion design"></figure>
+
+        <!-- ========== SITE (1) ========== -->
+            <figure class="card w3" data-posicao="3-2" style="--img:url('imagens/trabalhos/14.jpg')" data-video="videos/trabalhos/Site cortado.mp4" data-completo="videos/completos/SITE PORTFOLIO FOTOGRAFIA.mp4" data-drive="COLE-AQUI-O-LINK-DO-DRIVE" data-titulo="Site 14" data-cat="Site"></figure>
+    </div>
+</section>
+
+<!-- O QUE FAÇO -->
+<section class="secao servicos" id="servicos">
+    <div class="container">
+        <h2 class="titulo-secao">O que eu faço</h2>
+        <div class="servicos-lista">
+            <!-- COLOQUE AQUI: os serviços que você realmente oferece. Cada <article> é um bloco;
+                 copie/apague quantos quiser. -->
+            <article class="servico">
+                <h3>Captação</h3>
+                <p>Gravação de vídeo e foto para redes sociais, eventos e campanhas.</p>
+            </article>
+            <article class="servico">
+                <h3>Edição de vídeo</h3>
+                <p>Cortes, ritmo, cor e áudio para Reels, vídeos institucionais e conteúdo longo.</p>
+            </article>
+            <article class="servico">
+                <h3>Motion design</h3>
+                <p>Artes animadas, vinhetas e elementos gráficos feitos no After Effects.</p>
+            </article>
+            <article class="servico">
+                <h3>Lives</h3>
+                <p>Transmissões ao vivo no StreamYard, com cenas, vinhetas e operação durante o evento.</p>
+            </article>
+            <article class="servico">
+                <h3>Criação de Sites</h3>
+                <p>Desenvolvimento de sites modernos e responsivos, com foco em experiência do usuário e performance.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<br><br><br>
+
+<!-- HABILIDADES -->
+<section class="secao habilidades" id="habilidades">
+    <div class="container">
+        <h2 class="titulo-secao">Habilidades e ferramentas</h2>
+        <div class="grupos">
+            <!-- COLOQUE AQUI: suas ferramentas. Cada <li> dentro de <ul class="tags"> vira uma etiqueta. -->
+            <div class="grupo">
+                <h3>Vídeo e motion</h3>
+                <ul class="tags">
+                    <li>Premiere Pro</li>
+                    <li>After Effects</li>
+                    <li>StreamYard</li>
+                </ul>
+            </div>
+            <div class="grupo">
+                <h3>Design</h3>
+                <ul class="tags">
+                    <li>Photoshop</li>
+                    <li>Canva</li>
+                </ul>
+            </div>
+            <div class="grupo">
+                <h3>Código</h3>
+                <ul class="tags">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>Git e GitHub</li>
+                    <li>Vercel</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<br><br><br><br><br><br><br><br>
+
+<!-- CONTATO -->
+<section class="secao contato" id="contato">
+    <div class="container contato-caixa">
+        <h2 class="titulo-secao">Vamos conversar?</h2>
+        <p>Me chame para falar de um vídeo, de uma campanha ou de uma vaga.</p>
+        <div class="contato-links">
+            <!-- Troque pelos seus dados reais -->
+            <!-- COLOQUE AQUI: seus contatos reais.
+                 WhatsApp: troque SEUNUMERO pelo número com DDD, sem espaço (ex.: 5585999999999).
+                 E-mail, Instagram, LinkedIn e GitHub: troque os SEUUSUARIO. Apague os que não for usar. -->
+            <a class="botao botao-vazado" href="https://wa.me/+558596558953" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="botao botao-vazado" href="mailto:dmessina943@gmail.com">E-mail</a>
+            <a class="botao botao-vazado" href="https://instagram.com/SEUUSUARIO" target="_blank" rel="noopener">Instagram</a>
+            <a class="botao botao-vazado" href="https://www.linkedin.com/in/diego-messina-b79858360/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="botao botao-vazado" href="https://github.com/SEUUSUARIO" target="_blank" rel="noopener">GitHub</a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+    <p>© <span id="ano"></span> Diego Messina · Fortaleza, CE</p>
+</footer>
+
+<dialog id="lightbox" aria-label="Visualização do trabalho">
+    <button class="fechar" aria-label="Fechar">×</button>
+    <div class="lb-imagem" id="lbImagem"></div>
+    <p class="lb-legenda"><strong id="lbTitulo"></strong> <span id="lbCat"></span> <a id="lbLink" href="#" target="_blank" rel="noopener" hidden>Ver completo ↗</a></p>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
